@@ -1,0 +1,5 @@
+secrets/
+out/
+books/
+ext/
+__pycache__/
